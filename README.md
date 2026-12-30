@@ -30,21 +30,6 @@ I'm a **Computer Science Engineering fresher** based in **Bangalore, India**, fo
 
 ---
 
-### 🔄 Typical DevSecOps Pipeline Flow
-
-```mermaid
-flowchart LR
-    A["Git / GitHub"] --> B["Jenkins CI"]
-    B --> C["SonarQube (SAST)"]
-    C --> D["OWASP Check (SCA)"]
-    D --> E["Docker Build"]
-    E --> F["Trivy Scan"]
-    F --> G["Docker Hub / Nexus"]
-    G --> H["AWS EC2 Deploy"]
-```
-
----
-
 ### 🛠️ Tech Stack & Tooling
 
 <p align="center">
