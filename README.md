@@ -13,12 +13,6 @@
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=gosaripallisadikvalli@gmail.com&su=DevOps%20Opportunity%20%E2%80%94%20Sadik%20Vali%20G">
     <img src="https://img.shields.io/badge/EMAIL_(GMAIL)-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email via Gmail" />
   </a>
-  <a href="https://wa.me/917406610656?text=Hi%20Sadik%2C%20I%20saw%20your%20GitHub%20profile%20and%20would%20like%20to%20connect.">
-    <img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
-  <a href="tel:+917406610656">
-    <img src="https://img.shields.io/badge/CALL_%2B91_7406610656-10b981?style=for-the-badge" alt="Call Me" />
-  </a>
 </p>
 
 ---
@@ -54,7 +48,7 @@ flowchart LR
 ### 🛠️ Tech Stack & Tooling
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS EC2" width="46" height="46" title="AWS EC2" />&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" height="40" title="AWS" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" width="44" height="44" title="Linux" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg" alt="Jenkins" width="44" height="44" title="Jenkins" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg" alt="Maven" width="44" height="44" title="Maven" />&nbsp;&nbsp;&nbsp;
@@ -69,7 +63,7 @@ flowchart LR
 </p>
 
 **Cloud & Infrastructure**  
-![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 **CI/CD & Build Tools**  
@@ -119,5 +113,3 @@ flowchart LR
 
 - 🌐 **Portfolio:** [g-sadik.github.io/portfolio](https://g-sadik.github.io/portfolio/)
 - 📧 **Email:** [gosaripallisadikvalli@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=gosaripallisadikvalli@gmail.com&su=DevOps%20Opportunity%20%E2%80%94%20Sadik%20Vali%20G)
-- 💬 **WhatsApp:** [+91 7406610656](https://wa.me/917406610656?text=Hi%20Sadik%2C%20I%20saw%20your%20GitHub%20profile%20and%20would%20like%20to%20connect.)
-- 📞 **Phone:** [+91 7406610656](tel:+917406610656)
