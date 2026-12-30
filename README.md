@@ -1,28 +1,23 @@
-<!-- Animated Header Banner -->
+<h1 align="center">Hi, I'm Sadik Vali G 👋</h1>
+<h3 align="center">Entry-Level DevOps &amp; DevSecOps Engineer | CI/CD • Cloud • Security</h3>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05080f,50:0a3d62,100:10b981&height=190&section=header&text=Sadik%20Vali%20G&fontSize=46&fontColor=eef4ff&fontAlignY=36&desc=Entry-Level%20DevOps%20%26%20DevSecOps%20Engineer%20%7C%20CI%2FCD%20%E2%80%A2%20Cloud%20%E2%80%A2%20Security&descAlignY=60&descSize=16&animation=fadeIn" alt="Sadik Vali G Header" width="100%" />
+  <em>Automating code-to-cloud pipelines with Jenkins, Docker, Kubernetes, AWS EC2 &amp; automated security gates.</em>
 </p>
 
-<!-- Animated Typing SVG -->
+<!-- Direct Action Badges (Shields.io — reliable & fast) -->
 <p align="center">
   <a href="https://g-sadik.github.io/portfolio/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1100&color=00F0FF&center=true&vCenter=true&width=720&lines=Automating+code-to-cloud+with+CI%2FCD+pipelines+%F0%9F%9A%80;Hardening+builds+with+SonarQube%2C+OWASP+%26+Trivy+%F0%9F%9B%A1%EF%B8%8F;Containers+%26+Cloud%3A+Docker%2C+Kubernetes+%26+AWS+EC2+%E2%98%81%EF%B8%8F;Open+to+Entry-Level+DevOps+%2F+DevSecOps+Roles+%F0%9F%8E%AF" alt="Typing SVG" />
-  </a>
-</p>
-
-<!-- Direct Action Badges -->
-<p align="center">
-  <a href="https://g-sadik.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-00f0ff?style=for-the-badge&logo=googlechrome&logoColor=02101a" alt="Live Portfolio" />
+    <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-00b8d9?style=for-the-badge" alt="Live Portfolio" />
   </a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=gosaripallisadikvalli@gmail.com&su=DevOps%20Opportunity%20%E2%80%94%20Sadik%20Vali%20G">
-    <img src="https://img.shields.io/badge/EMAIL_ME_(GMAIL)-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email via Gmail" />
+    <img src="https://img.shields.io/badge/EMAIL_(GMAIL)-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email via Gmail" />
   </a>
   <a href="https://wa.me/917406610656?text=Hi%20Sadik%2C%20I%20saw%20your%20GitHub%20profile%20and%20would%20like%20to%20connect.">
     <img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
   <a href="tel:+917406610656">
-    <img src="https://img.shields.io/badge/CALL_%2B91_7406610656-10b981?style=for-the-badge&logo=phonepe&logoColor=white" alt="Call Me" />
+    <img src="https://img.shields.io/badge/CALL_%2B91_7406610656-10b981?style=for-the-badge" alt="Call Me" />
   </a>
 </p>
 
@@ -41,18 +36,48 @@ I'm a **Computer Science Engineering fresher** based in **Bangalore, India**, fo
 
 ---
 
+### 🔄 Typical DevSecOps Pipeline Flow
+
+```mermaid
+flowchart LR
+    A["Git / GitHub"] --> B["Jenkins CI"]
+    B --> C["SonarQube (SAST)"]
+    C --> D["OWASP Check (SCA)"]
+    D --> E["Docker Build"]
+    E --> F["Trivy Scan"]
+    F --> G["Docker Hub / Nexus"]
+    G --> H["AWS EC2 Deploy"]
+```
+
+---
+
 ### 🛠️ Tech Stack & Tooling
 
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS EC2" width="46" height="46" title="AWS EC2" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" width="44" height="44" title="Linux" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg" alt="Jenkins" width="44" height="44" title="Jenkins" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg" alt="Maven" width="44" height="44" title="Maven" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" width="44" height="44" title="Git" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" width="44" height="44" title="GitHub" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" width="46" height="46" title="Docker" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" width="44" height="44" title="Kubernetes" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tomcat/tomcat-original.svg" alt="Apache Tomcat" width="44" height="44" title="Apache Tomcat" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sonarqube/sonarqube-original.svg" alt="SonarQube" width="44" height="44" title="SonarQube" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="44" height="44" title="Python" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" alt="Bash" width="44" height="44" title="Bash" />
+</p>
+
 **Cloud & Infrastructure**  
-![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 **CI/CD & Build Tools**  
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![Apache Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Sonatype Nexus](https://img.shields.io/badge/Sonatype_Nexus-1E293B?style=flat-square&logo=sonatype&logoColor=white)
+![Sonatype Nexus](https://img.shields.io/badge/Sonatype_Nexus-1E293B?style=flat-square)
 
 **Containers & Orchestration**  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -63,8 +88,8 @@ I'm a **Computer Science Engineering fresher** based in **Bangalore, India**, fo
 **DevSecOps & Monitoring**  
 ![SonarQube](https://img.shields.io/badge/SonarQube_(SAST)-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
 ![OWASP](https://img.shields.io/badge/OWASP_Dependency--Check_(SCA)-000000?style=flat-square&logo=owasp&logoColor=white)
-![Trivy](https://img.shields.io/badge/Trivy_Scanner-1904DA?style=flat-square&logo=aquasecurity&logoColor=white)
-![Wazuh](https://img.shields.io/badge/Wazuh_(SIEM)-00A9E0?style=flat-square&logo=wazuh&logoColor=white)
+![Trivy](https://img.shields.io/badge/Trivy_Scanner-1904DA?style=flat-square)
+![Wazuh](https://img.shields.io/badge/Wazuh_(SIEM)-00A9E0?style=flat-square)
 
 **Scripting**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -90,23 +115,9 @@ I'm a **Computer Science Engineering fresher** based in **Bangalore, India**, fo
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=G-Sadik&show_icons=true&theme=tokyonight&hide_border=true&bg_color=05080f&title_color=00f0ff&icon_color=10b981&text_color=eef4ff" alt="Sadik's GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=G-Sadik&layout=compact&theme=tokyonight&hide_border=true&bg_color=05080f&title_color=00f0ff&text_color=eef4ff" alt="Top Languages" />
-</p>
-
----
-
 ### 🤝 Let's Connect
 
 - 🌐 **Portfolio:** [g-sadik.github.io/portfolio](https://g-sadik.github.io/portfolio/)
 - 📧 **Email:** [gosaripallisadikvalli@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=gosaripallisadikvalli@gmail.com&su=DevOps%20Opportunity%20%E2%80%94%20Sadik%20Vali%20G)
 - 💬 **WhatsApp:** [+91 7406610656](https://wa.me/917406610656?text=Hi%20Sadik%2C%20I%20saw%20your%20GitHub%20profile%20and%20would%20like%20to%20connect.)
 - 📞 **Phone:** [+91 7406610656](tel:+917406610656)
-
-<!-- Footer Wave -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:0a3d62,100:05080f&height=95&section=footer" alt="Footer Wave" width="100%" />
-</p>
